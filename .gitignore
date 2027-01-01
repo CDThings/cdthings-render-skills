@@ -1,0 +1,5 @@
+﻿.git-credentials
+*.git-credentials
+.env
+promo/raw/
+promo/raw2/
