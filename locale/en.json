@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "cdthings Render Skills",
+    "description": "Sidebar 'Render Skills' panel: browse six on-demand media workflow skills (routing / image rendering / Seedance video / ffmpeg editing / three.js 3D / motion graphics), expand a row for its body, and copy invocation commands.",
+    "detail": "docs/DETAIL.md"
+  }
+}

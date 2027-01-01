@@ -1,0 +1,55 @@
+{
+  "group": "mengto-workflow",
+  "label": "mengto 工作流组",
+  "source": "E:\\codespace\\other\\campus-digital-twin\\skills\\mengto\\agent-skills\\workflow",
+  "skills": [
+    {
+      "name": "create-project-history",
+      "description": "Create or update a project’s HISTORY.md from the original prompts, decisions, commits, tools, models, plugins, skills, music, voices, assets, open-source projects and URLs studied. Use to recover how a project was built, audit credits or prepare a sourced handoff for a tutorial.",
+      "whenToUse": "",
+      "path": "create-project-history/SKILL.md",
+      "id": "create-project-history",
+      "displayName": "create-project-history"
+    },
+    {
+      "name": "release-threeui-demo",
+      "description": "Release an interactive web project on ThreeUI with a direct HTML preview, a verified 4K60 MP4, open-source technique skills, and one Fil post with platform variants for X, Threads and LinkedIn.",
+      "whenToUse": "",
+      "path": "release-threeui-demo/SKILL.md",
+      "id": "release-threeui-demo",
+      "displayName": "release-threeui-demo"
+    },
+    {
+      "name": "workflow-progress-screenshots",
+      "description": "Show the user real screenshots of the work as it progresses, without being asked. Capture the start, the key moment and the result of every visual change, send them as files with captions as soon as each is ready, and look at every image before sending it. Use on any task with a visible result (UI, pages, games, 3D, charts, motion), when the user says \"show me\", \"screenshots\", \"keep giving me scre",
+      "whenToUse": "",
+      "path": "workflow-progress-screenshots/SKILL.md",
+      "id": "workflow-progress-screenshots",
+      "displayName": "workflow-progress-screenshots"
+    },
+    {
+      "name": "workflow-score-to-target",
+      "description": "Score work out of 10 against a clear rubric, then improve it round by round until every item reaches the target score the user named (for example \"get it to 8 out of 10\", \"bring everything under 6 up to 6+\"). Covers anchored rubrics, measurable criteria, independent or blind judging, before/after scorecards, and honest reporting of anything still short. Use whenever the user asks to score, rate, g",
+      "whenToUse": "",
+      "path": "workflow-score-to-target/SKILL.md",
+      "id": "workflow-score-to-target",
+      "displayName": "workflow-score-to-target"
+    },
+    {
+      "name": "workflow-ship-change",
+      "description": "Ship every change the way the user requires, with the guardrails. Take screenshots of the start, the key moment and the result; give the change its own changelog version with pictures; verify with tests; commit only your own files; merge with the latest main and push as a fast-forward; publish that exact main live; confirm each step; and report measured sizes, asking before any upload over 50 MB. ",
+      "whenToUse": "",
+      "path": "workflow-ship-change/SKILL.md",
+      "id": "workflow-ship-change",
+      "displayName": "workflow-ship-change"
+    },
+    {
+      "name": "workflow-threads-manager",
+      "description": "Oversee the other Claude threads (sessions) working on the same project. Check what each is doing, confirm finished work is merged to main, has its changelog entry with screenshots, and is live, archive threads that are truly done, and restart or flag threads that were cut off. Use when the user says \"check threads\", \"check new changes\", \"are the threads merged and pushed\", \"archive the done threa",
+      "whenToUse": "",
+      "path": "workflow-threads-manager/SKILL.md",
+      "id": "workflow-threads-manager",
+      "displayName": "workflow-threads-manager"
+    }
+  ]
+}

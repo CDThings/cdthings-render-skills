@@ -1,0 +1,15 @@
+﻿{
+  "group": "ai-holo-card",
+  "label": "ai-holo-card（全息卡片）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "ai-holo-card",
+      "description": "生成 3D 镭射全息收藏卡 / 闪卡 / 光栅双形态卡 / POM 浮雕卡。整合三个开源引擎（RuiC-card-skill 分层全息、holo-card-studio 镭射+光栅双路线、holo3D-card POM 浮雕）并用用户自有 Agnes Image 2.5 出图层，不耗 WorkBuddy 积分。触发词：镭射卡、闪卡、全息卡、光栅卡、一念神魔、双形态卡、双图卡、3D 卡牌、收藏卡、卡牌网页、可翻面卡牌、卡牌浮雕、镭射烫金、像素 logo 动效、card.blend、Blender 卡牌、Three.js 卡牌。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "ai-holo-card",
+      "displayName": "ai-holo-card"
+    }
+  ]
+}

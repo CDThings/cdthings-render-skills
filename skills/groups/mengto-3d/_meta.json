@@ -1,0 +1,415 @@
+{
+  "group": "mengto-3d",
+  "label": "mengto 3D 组",
+  "source": "E:\\codespace\\other\\campus-digital-twin\\skills\\mengto\\agent-skills\\3d",
+  "skills": [
+    {
+      "name": "3d-cloth-material",
+      "description": "Build convincing woven cloth in Three.js, with a thread-level weave normal map, sheen and anisotropic highlights, folds that never stretch the texture, hems with thickness, stitches, seams, frayed edges, fold occlusion, dye and wear variation, and light passing through thin fabric. Use for linen, silk, wool, canvas, curtains, banners, cloaks, tablecloths, tapestries or any 3D drape that currently ",
+      "whenToUse": "",
+      "path": "3d-cloth-material/SKILL.md",
+      "id": "3d-cloth-material",
+      "displayName": "3d-cloth-material"
+    },
+    {
+      "name": "3d-construction-sequence",
+      "description": "Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchronized shadows.",
+      "whenToUse": "",
+      "path": "3d-construction-sequence/SKILL.md",
+      "id": "3d-construction-sequence",
+      "displayName": "3d-construction-sequence"
+    },
+    {
+      "name": "3d-falling-leaves",
+      "description": "Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind, scene occlusion, and camera-aware recycling. Use for 3D autumn leaves or drifting foliage in Three.js and similar scenes; use falling-leaves for a 2D canvas overlay.",
+      "whenToUse": "",
+      "path": "3d-falling-leaves/SKILL.md",
+      "id": "3d-falling-leaves",
+      "displayName": "3d-falling-leaves"
+    },
+    {
+      "name": "3d-feature-objects",
+      "description": "Build a responsive feature grid with individual lit 3D objects that turn on hover and ease back into their composed poses. Use for product instruments, tools, or other small interactive illustrations inside HTML cards.",
+      "whenToUse": "",
+      "path": "3d-feature-objects/SKILL.md",
+      "id": "3d-feature-objects",
+      "displayName": "3d-feature-objects"
+    },
+    {
+      "name": "3d-floorplan-intro",
+      "description": ">-",
+      "whenToUse": "",
+      "path": "3d-floorplan-intro/SKILL.md",
+      "id": "3d-floorplan-intro",
+      "displayName": "3d-floorplan-intro"
+    },
+    {
+      "name": "3d-four-seasons",
+      "description": "Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground materials, snow, and particles without rebuilding the world. Use for seasonal controls, architectural walkthroughs, and outdoor scenes with four-season transitions.",
+      "whenToUse": "",
+      "path": "3d-four-seasons/SKILL.md",
+      "id": "3d-four-seasons",
+      "displayName": "3d-four-seasons"
+    },
+    {
+      "name": "3d-harbour-water",
+      "description": "Build sheltered waterfronts in Three.js with depth-aware reflections of docks and signs, rain rings, boats that ride the swell, and wakes that follow turns. Use for night harbours, canals, urban quays, or a game boat whose reflection slides away from the hull.",
+      "whenToUse": "",
+      "path": "3d-harbour-water/SKILL.md",
+      "id": "3d-harbour-water",
+      "displayName": "3d-harbour-water"
+    },
+    {
+      "name": "3d-high-poly-models",
+      "description": "Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up geometry, then prepare suitable runtime LODs and loading. Use when a user requests high polygon counts, ultra-realistic models, detailed architectural assets, or removal of visibly faceted geometry.",
+      "whenToUse": "",
+      "path": "3d-high-poly-models/SKILL.md",
+      "id": "3d-high-poly-models",
+      "displayName": "3d-high-poly-models"
+    },
+    {
+      "name": "3d-high-resolution-textures",
+      "description": "Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction, mipmaps, anisotropic filtering, and progressive asset delivery. Use for detailed wood, stone, fabric, foliage, and architectural close-ups without excessive download or GPU memory costs.",
+      "whenToUse": "",
+      "path": "3d-high-resolution-textures/SKILL.md",
+      "id": "3d-high-resolution-textures",
+      "displayName": "3d-high-resolution-textures"
+    },
+    {
+      "name": "3d-kasumidera-ultra-realism",
+      "description": "Build or art-direct walkable Three.js environments in Kasumidera’s painterly ultra-realism style. Use for warm weathered architecture, layered mountain scenery, volumetric light, and close-up materials that hold up at player height and 200% optical zoom.",
+      "whenToUse": "",
+      "path": "3d-kasumidera-ultra-realism/SKILL.md",
+      "id": "3d-kasumidera-ultra-realism",
+      "displayName": "3d-kasumidera-ultra-realism"
+    },
+    {
+      "name": "3d-metal-material",
+      "description": "Build hyperrealistic PBR metal in Three.js: steel, brass, gold, copper and iron as true conductors (metalness 1, measured F0 tint, no albedo) with roughness-varied finishes (polished, brushed anisotropic, aged with patina and worn edges) lit by a dark HDR studio of real bright window cards prefiltered with PMREM. Use when metal looks like grey plastic, a dull blur, or a black hole; when blades, to",
+      "whenToUse": "",
+      "path": "3d-metal-material/SKILL.md",
+      "id": "3d-metal-material",
+      "displayName": "3d-metal-material"
+    },
+    {
+      "name": "3d-modular-buildings",
+      "description": "Model human-scale buildings for a real-time 3D environment. Use for believable streets, waterfront districts, modular facades, entrances and rooftops that need to work from a distant approach and a walk-up camera.",
+      "whenToUse": "",
+      "path": "3d-modular-buildings/SKILL.md",
+      "id": "3d-modular-buildings",
+      "displayName": "3d-modular-buildings"
+    },
+    {
+      "name": "3d-orbit-inspect-demo",
+      "description": "Make a 3D object lean around on hover and open a full inspect view on click. Hover is a damped, bounded camera lean; click lifts the piece off its bench into the hand, where you drag to turn it, coast, dolly with wheel or pinch, and put it back with Esc, click-away or a Close button. Use for product, object, joinery and portfolio pieces in Three.js where a hover orbit and click-to-full-view must n",
+      "whenToUse": "",
+      "path": "3d-orbit-inspect-demo/SKILL.md",
+      "id": "3d-orbit-inspect-demo",
+      "displayName": "3d-orbit-inspect-demo"
+    },
+    {
+      "name": "3d-paper-material",
+      "description": "Build a paper sheet in Three.js that reads as paper up close — washi, cotton rag or kraft with baked fibre and tooth relief, laid and chain lines, a torn deckle edge with frayed fibres, four-layer thickness, a rolled corner and crease, ink that wicks along the fibres, toasted aged edges, contact shadows and back-lit translucency. Use for a hung sheet, scroll, page, label, shoji pane or card that m",
+      "whenToUse": "",
+      "path": "3d-paper-material/SKILL.md",
+      "id": "3d-paper-material",
+      "displayName": "3d-paper-material"
+    },
+    {
+      "name": "3d-retina-resolution",
+      "description": "Render a 3D canvas sharply on Retina and HiDPI displays, including explicit 200 percent resolution, synchronized renderer and post-processing sizes, correct pointer coordinates, and measured quality fallbacks. Use for blurry WebGL output, 2x rendering, high-resolution previews, and display-density changes.",
+      "whenToUse": "",
+      "path": "3d-retina-resolution/SKILL.md",
+      "id": "3d-retina-resolution",
+      "displayName": "3d-retina-resolution"
+    },
+    {
+      "name": "3d-sky-background",
+      "description": "Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, and coherent environment lighting. Use for architectural skies, outdoor 3D backgrounds, golden hour, and day-to-night sky transitions.",
+      "whenToUse": "",
+      "path": "3d-sky-background/SKILL.md",
+      "id": "3d-sky-background",
+      "displayName": "3d-sky-background"
+    },
+    {
+      "name": "3d-sky-rays",
+      "description": "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes.",
+      "whenToUse": "",
+      "path": "3d-sky-rays/SKILL.md",
+      "id": "3d-sky-rays",
+      "displayName": "3d-sky-rays"
+    },
+    {
+      "name": "3d-survey-scan",
+      "description": "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live.",
+      "whenToUse": "",
+      "path": "3d-survey-scan/SKILL.md",
+      "id": "3d-survey-scan",
+      "displayName": "3d-survey-scan"
+    },
+    {
+      "name": "3d-ultra-realistic-water",
+      "description": "Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel sky-cube and planar reflections, subsurface light through the crests, HDR sun glitter, Jacobian lace foam, a Kelvin wake, hull foam, buoyancy queries and aerial perspective into the sky's horizon haze. Use for shall",
+      "whenToUse": "",
+      "path": "3d-ultra-realistic-water/SKILL.md",
+      "id": "3d-ultra-realistic-water",
+      "displayName": "3d-ultra-realistic-water"
+    },
+    {
+      "name": "3d-underwater-god-rays",
+      "description": "Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half resolution so the light shafts converge on the sun, parallax with the camera and carry rippling caustic streaks, with a shimmering surface underside, a sun that wobbles through the ripples, and the same light dappling fish as they swim through the beams. Use for underwater scenes,",
+      "whenToUse": "",
+      "path": "3d-underwater-god-rays/SKILL.md",
+      "id": "3d-underwater-god-rays",
+      "displayName": "3d-underwater-god-rays"
+    },
+    {
+      "name": "3d-virtual-tour",
+      "description": "Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan navigation, orbit inspection, smooth mode handoffs, and progressive loading. Use for architectural walkthroughs, real-estate tours, museums, showrooms, and explorable spaces built with Three.js or a similar renderer.",
+      "whenToUse": "",
+      "path": "3d-virtual-tour/SKILL.md",
+      "id": "3d-virtual-tour",
+      "displayName": "3d-virtual-tour"
+    },
+    {
+      "name": "3d-wood-lighting-scorecard",
+      "description": "Light carved wood in a dark room in three.js, with procedural grain and pores, one warm key through a window, soft shadows that touch, light shafts, background rays and dust, then score the render out of 10 on an anchored rubric with a runnable headless scorecard and iterate until each item reaches the target. Use for oiled timber, kumiko, joinery and workshop scenes; wood that reads flat, plastic",
+      "whenToUse": "",
+      "path": "3d-wood-lighting-scorecard/SKILL.md",
+      "id": "3d-wood-lighting-scorecard",
+      "displayName": "3d-wood-lighting-scorecard"
+    },
+    {
+      "name": "3d-wood-material",
+      "description": "Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follows the form and survives macro close-ups without image textures. Use for wood boards, benches, carved panels, tool handles, joinery, floors, and any request to make 3D wood look re",
+      "whenToUse": "",
+      "path": "3d-wood-material/SKILL.md",
+      "id": "3d-wood-material",
+      "displayName": "3d-wood-material"
+    },
+    {
+      "name": "animate-a-station-sign",
+      "description": "Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and air quality. Use for the lightbox or room moniker above a door or bed.",
+      "whenToUse": "",
+      "path": "animate-a-station-sign/SKILL.md",
+      "id": "animate-a-station-sign",
+      "displayName": "animate-a-station-sign"
+    },
+    {
+      "name": "animate-ashwyrm-moves",
+      "description": "Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion, gesture timing and animation errors in a GLB or Three.js character switcher.",
+      "whenToUse": "",
+      "path": "animate-ashwyrm-moves/SKILL.md",
+      "id": "animate-ashwyrm-moves",
+      "displayName": "animate-ashwyrm-moves"
+    },
+    {
+      "name": "animate-procedural-birds",
+      "description": "Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flight and landing in wildlife scenes.",
+      "whenToUse": "",
+      "path": "animate-procedural-birds/SKILL.md",
+      "id": "animate-procedural-birds",
+      "displayName": "animate-procedural-birds"
+    },
+    {
+      "name": "build-a-cyberpunk-room",
+      "description": "Build a compact, explorable cyberpunk room in Three.js with practical lighting, a lived-in workbench, a moving exterior and walk-up interactions.",
+      "whenToUse": "",
+      "path": "build-a-cyberpunk-room/SKILL.md",
+      "id": "build-a-cyberpunk-room",
+      "displayName": "build-a-cyberpunk-room"
+    },
+    {
+      "name": "build-ashwyrm-character",
+      "description": "Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. Use for Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement library, or a character with broken shoulders, proportions, attachment seams or missing original parts.",
+      "whenToUse": "",
+      "path": "build-ashwyrm-character/SKILL.md",
+      "id": "build-ashwyrm-character",
+      "displayName": "build-ashwyrm-character"
+    },
+    {
+      "name": "build-readable-3d-books",
+      "description": "Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrated spreads, turn leaves, switch volumes and return it to the shelf.",
+      "whenToUse": "",
+      "path": "build-readable-3d-books/SKILL.md",
+      "id": "build-readable-3d-books",
+      "displayName": "build-readable-3d-books"
+    },
+    {
+      "name": "control-camera-lenses",
+      "description": "Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports.",
+      "whenToUse": "",
+      "path": "control-camera-lenses/SKILL.md",
+      "id": "control-camera-lenses",
+      "displayName": "control-camera-lenses"
+    },
+    {
+      "name": "endless-riding-parallax",
+      "description": "Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain range moves slowly.",
+      "whenToUse": "",
+      "path": "endless-riding-parallax/SKILL.md",
+      "id": "endless-riding-parallax",
+      "displayName": "endless-riding-parallax"
+    },
+    {
+      "name": "forest-floor-specimen",
+      "description": "Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section.",
+      "whenToUse": "",
+      "path": "forest-floor-specimen/SKILL.md",
+      "id": "forest-floor-specimen",
+      "displayName": "forest-floor-specimen"
+    },
+    {
+      "name": "hover-particle-dissolve",
+      "description": "Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen viewers.",
+      "whenToUse": "",
+      "path": "hover-particle-dissolve/SKILL.md",
+      "id": "hover-particle-dissolve",
+      "displayName": "hover-particle-dissolve"
+    },
+    {
+      "name": "inspect-game-cartridges",
+      "description": "Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its slot. Use for molded cases, gold finishes, printed labels and drag inspection.",
+      "whenToUse": "",
+      "path": "inspect-game-cartridges/SKILL.md",
+      "id": "inspect-game-cartridges",
+      "displayName": "inspect-game-cartridges"
+    },
+    {
+      "name": "interactive-topography",
+      "description": "Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover highlights and a press-triggered seismic particle wave. Use for timeline atlases and topographic section backgrounds.",
+      "whenToUse": "",
+      "path": "interactive-topography/SKILL.md",
+      "id": "interactive-topography",
+      "displayName": "interactive-topography"
+    },
+    {
+      "name": "light-a-threejs-workspace",
+      "description": "Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coupled lighting presets.",
+      "whenToUse": "",
+      "path": "light-a-threejs-workspace/SKILL.md",
+      "id": "light-a-threejs-workspace",
+      "displayName": "light-a-threejs-workspace"
+    },
+    {
+      "name": "light-shallow-focus-groves",
+      "description": "Compose a three-dimensional woodland behind a portrait or product hero. Use for sunlit leaves, canopy-cut god rays in morning mist, layered parallax and shallow focus that follows the subject.",
+      "whenToUse": "",
+      "path": "light-shallow-focus-groves/SKILL.md",
+      "id": "light-shallow-focus-groves",
+      "displayName": "light-shallow-focus-groves"
+    },
+    {
+      "name": "model-retro-consoles",
+      "description": "Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection of molded plastic, readable hardware labels and believable shelf contact.",
+      "whenToUse": "",
+      "path": "model-retro-consoles/SKILL.md",
+      "id": "model-retro-consoles",
+      "displayName": "model-retro-consoles"
+    },
+    {
+      "name": "model-threejs-control-icons",
+      "description": "Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas.",
+      "whenToUse": "",
+      "path": "model-threejs-control-icons/SKILL.md",
+      "id": "model-threejs-control-icons",
+      "displayName": "model-threejs-control-icons"
+    },
+    {
+      "name": "perching-butterfly",
+      "description": "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed.",
+      "whenToUse": "",
+      "path": "perching-butterfly/SKILL.md",
+      "id": "perching-butterfly",
+      "displayName": "perching-butterfly"
+    },
+    {
+      "name": "project-depth-mapped-layers",
+      "description": "Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for image-to-Blender scenes with foreground subjects, occlusion, parallax and camera-matched material passes.",
+      "whenToUse": "",
+      "path": "project-depth-mapped-layers/SKILL.md",
+      "id": "project-depth-mapped-layers",
+      "displayName": "project-depth-mapped-layers"
+    },
+    {
+      "name": "relight-layers-in-blender",
+      "description": "Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections and a matching clay or dotted-scan breakdown. Use after a scene has registered materials and depth geometry.",
+      "whenToUse": "",
+      "path": "relight-layers-in-blender/SKILL.md",
+      "id": "relight-layers-in-blender",
+      "displayName": "relight-layers-in-blender"
+    },
+    {
+      "name": "relight-painted-surfaces",
+      "description": "Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.",
+      "whenToUse": "",
+      "path": "relight-painted-surfaces/SKILL.md",
+      "id": "relight-painted-surfaces",
+      "displayName": "relight-painted-surfaces"
+    },
+    {
+      "name": "ride-particles-and-clouds",
+      "description": "Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light.",
+      "whenToUse": "",
+      "path": "ride-particles-and-clouds/SKILL.md",
+      "id": "ride-particles-and-clouds",
+      "displayName": "ride-particles-and-clouds"
+    },
+    {
+      "name": "rig-modular-characters",
+      "description": "Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a native 4K motion review. Use for a full build, retargeting a movement library, or repairing issues such as sliding feet, twisted wrists and cloth clipping.",
+      "whenToUse": "",
+      "path": "rig-modular-characters/SKILL.md",
+      "id": "rig-modular-characters",
+      "displayName": "rig-modular-characters"
+    },
+    {
+      "name": "scroll-3d-scene-tour",
+      "description": ">-",
+      "whenToUse": "",
+      "path": "scroll-3d-scene-tour/SKILL.md",
+      "id": "scroll-3d-scene-tour",
+      "displayName": "scroll-3d-scene-tour"
+    },
+    {
+      "name": "scroll-fisheye-dolly-zoom",
+      "description": "Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays framed.",
+      "whenToUse": "",
+      "path": "scroll-fisheye-dolly-zoom/SKILL.md",
+      "id": "scroll-fisheye-dolly-zoom",
+      "displayName": "scroll-fisheye-dolly-zoom"
+    },
+    {
+      "name": "sculpt-wax-seals",
+      "description": "Make a floating, hand-pressed wax logo in Three.js with an incised mark, rolled edges, subtle morphs and thickness-dependent sunlight. Use when a hero emblem needs to hold up under orbit and changing light.",
+      "whenToUse": "",
+      "path": "sculpt-wax-seals/SKILL.md",
+      "id": "sculpt-wax-seals",
+      "displayName": "sculpt-wax-seals"
+    },
+    {
+      "name": "simulate-character-cloth",
+      "description": "Make a character's sash, scarf, cape or layered clothing feel like fabric in Blender and in a GLB viewer. Use for Ashwyrm cloth, plastic folds, stiff collars, moving clips, grounded drapes, wind controls, animated shape keys, garment collision or a wind gust that works while playback is paused.",
+      "whenToUse": "",
+      "path": "simulate-character-cloth/SKILL.md",
+      "id": "simulate-character-cloth",
+      "displayName": "simulate-character-cloth"
+    },
+    {
+      "name": "stage-3d-portraits",
+      "description": "Fit and light an interactive, shoulder-cropped 3D portrait in Blender and Three.js. Use when eyes, separate fingers and accessories must survive close inspection, natural blinking, limited orbit and pointer-driven lighting.",
+      "whenToUse": "",
+      "path": "stage-3d-portraits/SKILL.md",
+      "id": "stage-3d-portraits",
+      "displayName": "stage-3d-portraits"
+    },
+    {
+      "name": "woodland-chapter-cameras",
+      "description": "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses.",
+      "whenToUse": "",
+      "path": "woodland-chapter-cameras/SKILL.md",
+      "id": "woodland-chapter-cameras",
+      "displayName": "woodland-chapter-cameras"
+    }
+  ]
+}

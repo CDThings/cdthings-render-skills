@@ -1,0 +1,15 @@
+﻿{
+  "group": "char-refboard",
+  "label": "char-refboard（角色参考板）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "char-refboard",
+      "description": "给任意角色参考图出一张\"多角度形象信息卡\"（character reference sheet / model sheet）——含 正面/侧面/背面/脸部特写/爪爪或局部特写/腹部 六个统一姿态，锁定 3D 真实仿真风格与角色一致性，再本地叠上中文标签与卡头标题。全程走 Agnes 图片模型出纯视觉设定板（无文字，避开文字乱码）+ 本地 Pillow 叠中文标签。触发词：形象信息卡、多角度设定卡、character sheet、参考板、设定板、正侧背特写卡、给这个角色出一张信息卡。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "char-refboard",
+      "displayName": "char-refboard"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "group": "sticker-pack-studio",
+  "label": "sticker-pack-studio（表情包工坊）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "sticker-pack-studio",
+      "description": "生成一套角色表情包（sticker pack）的端到端工作流：从 AIGC 角色底图到 240×240 带标题静态 PNG、循环 GIF、N 宫格总览与归档。当用户要求做表情包/emoji pack/角色贴纸、把静态图批量动态化成循环 GIF、给角色图统一加中文标题、或要\"一套 N 张统一风格表情\"时使用。默认全部走用户自有 Agnes 系列模型（Image 2.5 出图 + Video 2.5 出视频）+ 本地 rembg 抠图，不耗 WorkBuddy 自带额度。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "sticker-pack-studio",
+      "displayName": "sticker-pack-studio"
+    }
+  ]
+}

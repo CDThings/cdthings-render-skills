@@ -1,0 +1,15 @@
+﻿{
+  "group": "retro-pixel-icon",
+  "label": "retro-pixel-icon（复古像素图标）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "retro-pixel-icon",
+      "description": "老式全彩像素风图标生成。用户给出任意提示词/主题/物体/符号/角色/道具时，默认生成 1:1 正方形“老式全彩像素风图标”：复古 CRT 黄色或指定色相满幅画面、无屏幕边框、无文字、无 logo、无 UI、无现代元素，主体为居中全彩 8-bit 像素图标，带像素点阵、扫描线、轻微 VHS/胶片颗粒。当用户说“用老式全彩像素风图标风格生成”“生成全彩像素图标”“做 1:1 像素风 icon”“retro pixel icon”时使用。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "retro-pixel-icon",
+      "displayName": "retro-pixel-icon"
+    }
+  ]
+}

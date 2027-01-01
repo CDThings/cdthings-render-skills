@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "cdthings 渲染技能合集",
+    "description": "左侧栏「渲染技能合集」面板：浏览 6 个按需执行的媒体工作流技能（路由/图片渲染/Seedance 视频/ffmpeg 剪辑/three.js 3D/图形动效），点击行展开正文，复制指令快速引用。会话中描述任务，模型会路由到对应技能。",
+    "detail": "docs/DETAIL.md"
+  }
+}

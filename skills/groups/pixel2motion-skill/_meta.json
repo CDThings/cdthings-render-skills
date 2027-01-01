@@ -1,0 +1,15 @@
+﻿{
+  "group": "pixel2motion-skill",
+  "label": "pixel2motion（像素动效）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "pixel2motion-skill",
+      "description": "把像素 logo（PNG/JPG/WebP/截图）转成平滑可编辑 SVG，再编排成品牌 logo 动画（独立 JS 渲染 HTML + GIF/视频预览 + motion QA 证据），应用迪士尼 12 条动画原则。触发：做 logo 动画、logo reveal / splash / 品牌开场、把 logo 图转成动画 SVG 或 HTML、给矢量 mark 加动效、做 loading/idle/hover 动效、像素转矢量再动效。v2：含自交叉 draw-on 编排（split-fill、精确缓动细分、tip glint）、闭合变宽 ribbon 拟合、定量 motion QA（easing probe、ink-delta 连续性扫描）。英文关键词：animate logo, SVG logo reveal, brand intro, pixel-to-vector reconstru",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "pixel2motion-skill",
+      "displayName": "pixel2motion-skill"
+    }
+  ]
+}

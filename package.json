@@ -1,0 +1,35 @@
+{
+  "name": "@local/cdthings-render-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "cdthings 渲染技能合集：左侧栏入口 + 图片/视频/3D/图形动效媒体工作流技能",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "skills/**/*.md",
+    "skills/**/_meta.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "engines": { "dsh": "^0.4.0-rc.2" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

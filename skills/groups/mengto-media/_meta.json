@@ -1,0 +1,63 @@
+{
+  "group": "mengto-media",
+  "label": "mengto 媒体组",
+  "source": "E:\\codespace\\other\\campus-digital-twin\\skills\\mengto\\agent-skills\\media",
+  "skills": [
+    {
+      "name": "aura-asset-images",
+      "description": "Use when you need high-quality stock-style images from Aura Assets (aura.build/assets) similar to Unsplash for design mockups and marketing: backgrounds, abstract wallpapers, architecture, portraits, and headshots. Includes a workflow for searching by tag on aura.build/assets and returns 5 real image URLs per category plus practical guidance for using different resolutions and aspect ratios.",
+      "whenToUse": "",
+      "path": "aura-asset-images/SKILL.md",
+      "id": "aura-asset-images",
+      "displayName": "aura-asset-images"
+    },
+    {
+      "name": "create-ai-avatar",
+      "description": "Make an AI avatar of yourself that looks and sounds like you. A HeyGen digital twin trained on a couple of minutes of your own footage says lines you never recorded, in your own ElevenLabs voice, lip-synced from the audio, on the engine whose mouth moves most like yours. Covers picking and joining takes, training, consent, making the voice, rendering the same line on Avatar 6 (HeyGen's newest, thr",
+      "whenToUse": "",
+      "path": "create-ai-avatar/SKILL.md",
+      "id": "create-ai-avatar",
+      "displayName": "create-ai-avatar"
+    },
+    {
+      "name": "digital-twin",
+      "description": "Build a digital twin of yourself, meaning photoreal stills of you in your own real room, talking video clips of you, and lines in your own cloned voice, that people who know you accept as you. It's a proven workflow (160+ numbered stills over two dozen rounds, 20+ talking drafts and a voice taken from 8.7 to 9.2/10 on one creator's twin, Nov 2026). It covers consent, picking references from your o",
+      "whenToUse": "",
+      "path": "digital-twin/SKILL.md",
+      "id": "digital-twin",
+      "displayName": "digital-twin"
+    },
+    {
+      "name": "html-explainer-video",
+      "description": "Turn a product, a feature or an idea into a finished one-minute explainer video in any look: a script (hook, benefit, quick tutorial, try it), a voice whose words are the clock, HTML scenes drawn from that one clock and rendered frame by frame at 2×, and an edit in Fil's video editor over MCP with captions, music, sound effects and chapters. The look is an input, read from the person's site or a n",
+      "whenToUse": "",
+      "path": "html-explainer-video/SKILL.md",
+      "id": "html-explainer-video",
+      "displayName": "html-explainer-video"
+    },
+    {
+      "name": "html-reel",
+      "description": "Turn a tweet, a video, a YouTube video or a landing page into a 9:16 reel (Instagram Reels, TikTok, Shorts) that says what the source says and looks like it, with every cut on a word. Read the source (its words, its media, its measured fonts and colours), pick a structure (a promo, a showcase, \"found this\", an explainer, before and after), write the script in the creator's voice from the source's ",
+      "whenToUse": "",
+      "path": "html-reel/SKILL.md",
+      "id": "html-reel",
+      "displayName": "html-reel"
+    },
+    {
+      "name": "unsplash-asset-images",
+      "description": "Use when you need to pick high-quality Unsplash images for product/design assets (avatars, headshots, portraits, large website backgrounds, and abstract wallpapers) and output real Unsplash URLs plus practical instructions for producing the right resolutions and aspect ratios (1:1, 4:5, 3:4, 16:9, 9:16).",
+      "whenToUse": "",
+      "path": "unsplash-asset-images/SKILL.md",
+      "id": "unsplash-asset-images",
+      "displayName": "unsplash-asset-images"
+    },
+    {
+      "name": "url-to-motion-design",
+      "description": "Turn a launch film, product video or post at a URL (an X or Twitter post, YouTube, Vimeo, a direct video link) into Fil HTML motion scenes. Captures the film's best 5 to 10 distinct motion-graphics shots as screenshots and clips, rebuilds each as an original Fil motion scene in its look with Fil's own words, polishes them with blind judges to 8/10, puts them in a section of the HTML motion scenes ",
+      "whenToUse": "",
+      "path": "url-to-motion-design/SKILL.md",
+      "id": "url-to-motion-design",
+      "displayName": "url-to-motion-design"
+    }
+  ]
+}

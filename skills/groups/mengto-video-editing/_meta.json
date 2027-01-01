@@ -1,0 +1,119 @@
+{
+  "group": "mengto-video-editing",
+  "label": "mengto 剪辑组",
+  "source": "E:\\codespace\\other\\campus-digital-twin\\skills\\mengto\\agent-skills\\video-editing",
+  "skills": [
+    {
+      "name": "genjutsu-scene",
+      "description": "Make a scene of Meng To himself inside any world, saying his line with his own face, voice and mouth, from his HeyGen Avatar 6 twin to Genjutsu. The world comes from the video's own footage (a game capture), a three.js 3D scene or a Blender scene, in its costume and light. Avatar 6 always, Genjutsu only if necessary. Greymourn scene one recipe (Nov 2026, rules updated 23 Nov) with a new Avatar 6 c",
+      "whenToUse": "",
+      "path": "genjutsu-scene/SKILL.md",
+      "id": "genjutsu-scene",
+      "displayName": "genjutsu-scene"
+    },
+    {
+      "name": "landing-page-to-tutorial",
+      "description": "Run the whole chain for a long YouTube tutorial (15 to 25 minutes) that starts by designing and building landing pages with a coding model and ends with the released video, its free pack, a short and the posts. It begins by asking the setup questions (length, what it teaches, which pages, first pass or polished builds, the look, how the creator appears, voice, music, sponsor rules), then plans, de",
+      "whenToUse": "",
+      "path": "landing-page-to-tutorial/SKILL.md",
+      "id": "landing-page-to-tutorial",
+      "displayName": "landing-page-to-tutorial"
+    },
+    {
+      "name": "long-video-to-short",
+      "description": "Turn a finished long video (a tutorial, a making-of, a first impression) into a 60-second 9:16 short for Instagram Reels, YouTube Shorts and TikTok, at 1080 × 1920, 60 fps and under 30 MB, with you on camera as your HeyGen Avatar 6 twin. Script the useful part in your own voice, voice it with your cloned voice, time every caption word to its sound by phrases, crop the long video's own 4K footage f",
+      "whenToUse": "",
+      "path": "long-video-to-short/SKILL.md",
+      "id": "long-video-to-short",
+      "displayName": "long-video-to-short"
+    },
+    {
+      "name": "making-of-film",
+      "description": "Make Meng To's 4–5 minute \"how I made X\" YouTube film from a finished project or a brief, as the Greymourn Castle tutorial was made (Nov 2026) and as he ruled after it (19–23 Nov). A demo, not a presentation, with the exact real UI and real pages full frame for at least 25 % of the runtime; the film's look from the project's own palette and 4K captures, no invented UI; a plain grade-five script in",
+      "whenToUse": "",
+      "path": "making-of-film/SKILL.md",
+      "id": "making-of-film",
+      "displayName": "making-of-film"
+    },
+    {
+      "name": "plan-youtube-tutorial",
+      "description": "Plan or update a hands-on YouTube tutorial in Tutorial.MD from the real project, its first prompts, audience questions and analytics. Use for a roughly 30-minute build breakdown with five chapters, Codex demos, source-backed skills, three-screen collages, presenter layouts and recordable dialogue.",
+      "whenToUse": "",
+      "path": "plan-youtube-tutorial/SKILL.md",
+      "id": "plan-youtube-tutorial",
+      "displayName": "plan-youtube-tutorial"
+    },
+    {
+      "name": "project-to-tutorial-film",
+      "description": "Turn a finished project (a landing page, game, app, 3D piece, plugin or any demo) and its history of prompts, commits, images, video, 3D files and code into a detailed 20 to 30 minute 4K60 YouTube tutorial, in the style of Meng To's Saltmere film and the project's own look. Covers the facts file, chapters, script, voice, frame-exact captures, scenes drawn in HTML and timed to the voice, an on-came",
+      "whenToUse": "",
+      "path": "project-to-tutorial-film/SKILL.md",
+      "id": "project-to-tutorial-film",
+      "displayName": "project-to-tutorial-film"
+    },
+    {
+      "name": "review-video-scenes",
+      "description": "Use for video editing QA, rough cuts, tutorials and shot reviews. Find filler, AI slop, invented claims, accent drift, low-res footage, excess zoom, visual overlap, poor 3D work and misleading demos. List timecoded fixes for approval before changing existing scenes. Check and correct new scenes as you build them.",
+      "whenToUse": "",
+      "path": "review-video-scenes/SKILL.md",
+      "id": "review-video-scenes",
+      "displayName": "review-video-scenes"
+    },
+    {
+      "name": "room-short-9x16",
+      "description": "Make a 60-second 9:16 short from a finished long video, set in the creator's own 3D room. About 60% is the product demo playing on their real devices, rendered in Blender on a rented GPU (RunPod, Cycles), and about 40% is them on camera, generated with Seedance 2.5 from approved dark-study stills (drafts first, then 1080p finals of the picked takes), with Inter Tight words set in the scene, a musi",
+      "whenToUse": "",
+      "path": "room-short-9x16/SKILL.md",
+      "id": "room-short-9x16",
+      "displayName": "room-short-9x16"
+    },
+    {
+      "name": "short-release",
+      "description": "Release a finished 9:16 short on Instagram, YouTube Shorts and TikTok and close the release out. One Fil post node with a variant per platform, the Instagram comment-keyword Auto-DM set ahead, the Short's Related video pointed at the full video, TikTok posted through TikTok Studio, then the after-post check (links, privacy, review state, DMs sent, labels), the free pack kept true, a ledger line fo",
+      "whenToUse": "",
+      "path": "short-release/SKILL.md",
+      "id": "short-release",
+      "displayName": "short-release"
+    },
+    {
+      "name": "short-twin-camera",
+      "description": "Recut a finished vertical short with the creator’s trained HeyGen Avatar 6 twin below the demo. Use when replacing on-camera scenes, choosing a half, third or full camera layout, or preparing separate Instagram and Shorts/TikTok endings. Covers the script, layout mock, voice slots, render quote, composition and review.",
+      "whenToUse": "",
+      "path": "short-twin-camera/SKILL.md",
+      "id": "short-twin-camera",
+      "displayName": "short-twin-camera"
+    },
+    {
+      "name": "sponsored-tutorial-film",
+      "description": "Make a long-form sponsored YouTube tutorial (20 to 30 minutes, 4K60) the way Meng To made one for a sponsor. The film is HTML drawn from one clock, his cloned voice's word times. It shows the real app, real captures, an exact Claude Code window typing his real prompts beside the result, and the sponsor's product run for real on his account, then drawn in HTML from its real screens, with his HeyGen",
+      "whenToUse": "",
+      "path": "sponsored-tutorial-film/SKILL.md",
+      "id": "sponsored-tutorial-film",
+      "displayName": "sponsored-tutorial-film"
+    },
+    {
+      "name": "techniques-short",
+      "description": "Make a 9:16 \"how I made this\" short that shares the techniques behind something you built (a landing page, an app, a 3D scene, a film, a tutorial's project) for Instagram Reels, YouTube Shorts and TikTok, linking to the full video. The result on camera as the hook, three or four numbered techniques each shown on the real thing (the live page recorded full width and pushed into, your prompts typed ",
+      "whenToUse": "",
+      "path": "techniques-short/SKILL.md",
+      "id": "techniques-short",
+      "displayName": "techniques-short"
+    },
+    {
+      "name": "tiktok-post",
+      "description": "Post or schedule a video on TikTok through TikTok Studio on the web, in the built-in browser pane, so it goes out public with its caption, the AI-generated label and the right settings. Use this for every TikTok post while TikTok has not approved Fil's app, because a TikTok post sent from Fil (or any unapproved API app) never appears on the account even though Fil says \"posted\". Use when someone s",
+      "whenToUse": "",
+      "path": "tiktok-post/SKILL.md",
+      "id": "tiktok-post",
+      "displayName": "tiktok-post"
+    },
+    {
+      "name": "weekly-project-roundup",
+      "description": "Turn four projects from the past week into a single social post and a 2×2 demo video. Use the original launch posts to write URL-first descriptions and assemble existing recordings into a 4K60 grid, or capture a missing demo.",
+      "whenToUse": "",
+      "path": "weekly-project-roundup/SKILL.md",
+      "id": "weekly-project-roundup",
+      "displayName": "weekly-project-roundup"
+    }
+  ]
+}

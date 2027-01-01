@@ -1,0 +1,15 @@
+﻿{
+  "group": "cdthings-video-package",
+  "label": "cdthings-video-package（视频包管线）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "cdthings-video-package",
+      "description": "用 Agnes 系列模型做\"角色定稿图 → 多段视频 → 无缝拼接\"的动漫/角色视频生成管线。支持角色一致性锁定（reference 多图模式）、循环视频（keyframe）、长视频分段拼接、拟人宠物/多角色场景。当用户要求生成带角色的动漫视频、战斗/剧情片段、角色一致性视频、把定稿图做成动态视频、或\"三小只\"这类多角色 2D 动画时使用。全程走用户自有 Agnes 模型（Image 2.5 + Video 2.5），不耗 WorkBuddy 自带额度。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "cdthings-video-package",
+      "displayName": "cdthings-video-package"
+    }
+  ]
+}

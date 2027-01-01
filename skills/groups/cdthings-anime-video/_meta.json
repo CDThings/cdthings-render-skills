@@ -1,0 +1,15 @@
+﻿{
+  "group": "cdthings-anime-video",
+  "label": "cdthings-anime-video（动漫视频包）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "cdthings-anime-video",
+      "description": "动漫视频生成完整管线：角色定稿图 → 可灵 4.5 方法论分镜 prompt → Agnes reference 多图出片 → 拼接成片。支持多角色一致性锁定、拟人动物/机甲变身、城市/森林/宇宙多场景、爆炸终结段。当用户要求生成\"三小只\"这类多角色动漫视频、战斗/剧情/变身/毁灭场面、角色定稿做成动态视频、或要\"地球毁灭\"\"大招相撞\"这种高燃结尾时使用。全程走用户自有 Agnes 模型（Image 2.5 + Video 2.5），不耗 WorkBuddy 自带额度。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "cdthings-anime-video",
+      "displayName": "cdthings-anime-video"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "group": "sculta-modeling",
+  "label": "sculta-modeling（Sculta 建模）",
+  "source": "author-workbuddy",
+  "skills": [
+    {
+      "name": "sculta-modeling",
+      "description": "用 Sculta（纯 Rust 无头三维建模引擎，原名 Forma）秒级生成水密参数化实体——机械零件、外壳、支架、齿轮、螺纹、管路、法兰、卡扣、3D打印件、注塑模具、CAD 导出。触发词：3D建模、建模一个、参数化建模、水密实体、STL、STEP、3MF、GLB导出、3D打印件、外壳设计、支架、机构件、散热片、工装夹具、开孔、倒角、布尔运算、薄壁、卡槽、散热孔阵列、装配间隙、公差检查、AI工控机结构件。",
+      "whenToUse": "",
+      "path": "SKILL.md",
+      "id": "sculta-modeling",
+      "displayName": "sculta-modeling"
+    }
+  ]
+}

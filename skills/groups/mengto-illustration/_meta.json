@@ -1,0 +1,127 @@
+{
+  "group": "mengto-illustration",
+  "label": "mengto 插画组",
+  "source": "E:\\codespace\\other\\campus-digital-twin\\skills\\mengto\\agent-skills\\illustration",
+  "skills": [
+    {
+      "name": "illustration-bold-pop",
+      "description": "Draws hand-authored SVG spot illustrations in a bold pop-geometric style for design and coding scenes. Identifying traits: a thick navy outline on every shape, solid navy extrusions that always step down-right, saturated flat fills (hot pink, lemon, aqua, violet, mint, lime) textured with navy hatching and dots, and a dense overlapping cluster of chunky props (browser windows, pinwheel tiles, iso ",
+      "whenToUse": "",
+      "path": "illustration-bold-pop/SKILL.md",
+      "id": "illustration-bold-pop",
+      "displayName": "illustration-bold-pop"
+    },
+    {
+      "name": "illustration-flat",
+      "description": "Draws flat vector illustrations as SVG cards (480x360): slim, long-limbed people acting out one design or coding moment with one hero prop. Identified by no outlines on big shapes, thin white fold strokes as the only shading, navy only for hair, sneakers and a few hairlines, small heads (about 1:7) with big hands and white sneakers, and sparse floating confetti with no ground line, in lavender, in",
+      "whenToUse": "",
+      "path": "illustration-flat/SKILL.md",
+      "id": "illustration-flat",
+      "displayName": "illustration-flat"
+    },
+    {
+      "name": "illustration-flat-with-black",
+      "description": "Draws flat vector spot illustrations of tall, long-legged people doing design and coding things, with solid black as a main colour. Traits: no outlines on coloured fills; black as big solid shapes (hair, trousers, shoes, devices) and as thin detail lines; denim blue, leaf green, sun yellow and tomato red on cream skin; dot eyes, round glasses and blush; big shoes on one thin black ground line; two",
+      "whenToUse": "",
+      "path": "illustration-flat-with-black/SKILL.md",
+      "id": "illustration-flat-with-black",
+      "displayName": "illustration-flat-with-black"
+    },
+    {
+      "name": "illustration-framed-panel",
+      "description": "Draws original design-and-coding scenes as SVG cards (480x360) in a framed-panel cartoon style. Identifying traits are a soft pastel card with a periwinkle-violet panel framed in thin navy, outline-only clouds and a pale lavender floor band with dashes inside it; L-shaped corner brackets outside two corners; white speech bubbles, UI cards and bushes that break out over the frame edge; and a semi-r",
+      "whenToUse": "",
+      "path": "illustration-framed-panel/SKILL.md",
+      "id": "illustration-framed-panel",
+      "displayName": "illustration-framed-panel"
+    },
+    {
+      "name": "illustration-grainy-gouache",
+      "description": "Draws original cosy animal scenes as hand-authored SVG cards (480x360) in a grainy gouache, risograph-like style. Identifying traits are flat shapes with no outlines on a hot-pink card; soft 3-4 stop gradient shading on every rounded form, darker toward edges and base; a fine dark multiply grain that gathers at each shape's edges; a chalky purple-pink shadow pooled under the group; and big glossy ",
+      "whenToUse": "",
+      "path": "illustration-grainy-gouache/SKILL.md",
+      "id": "illustration-grainy-gouache",
+      "displayName": "illustration-grainy-gouache"
+    },
+    {
+      "name": "illustration-halftone-line",
+      "description": "Draws hand-authored SVG spot illustrations in a halftone line style for design and coding scenes. Identifying traits are a confident black line with a slight hand wobble and contours left open, grey tones made only of fine halftone dots clipped to shapes, a few solid black masses (hair, leaves, a bag, a black tee), warm off-white paper and no colour at all. Covers the two-ink palette, line weights",
+      "whenToUse": "",
+      "path": "illustration-halftone-line/SKILL.md",
+      "id": "illustration-halftone-line",
+      "displayName": "illustration-halftone-line"
+    },
+    {
+      "name": "illustration-ink-sketch",
+      "description": "Draws hand-inked cartoon critters and living objects as SVG cards (480x360), each acting out a coding or design idea. Identified by thick black brush-pen outlines that swell and taper and break into separate strokes, loose marker-and-watercolour fills that slip past the line, diagonal hatching instead of solid shadow, huge googly eyes with two specular dots, and stray ink hairs and flecks, in toma",
+      "whenToUse": "",
+      "path": "illustration-ink-sketch/SKILL.md",
+      "id": "illustration-ink-sketch",
+      "displayName": "illustration-ink-sketch"
+    },
+    {
+      "name": "illustration-isometric-mono",
+      "description": "Draws true-isometric diorama illustrations of developer and design workspaces in one green ramp, generated as SVG with a bundled scene kit. Traits: one rounded off-white slab with a faceted bevelled edge; every face filled by the way it faces (top lightest, right darkest) from five greens; 0.9 deep-green outlines on every edge; dense fine repeated detail (rack units, ribs, vents, keys, code lines)",
+      "whenToUse": "",
+      "path": "illustration-isometric-mono/SKILL.md",
+      "id": "illustration-isometric-mono",
+      "displayName": "illustration-isometric-mono"
+    },
+    {
+      "name": "illustration-isometric-v2",
+      "description": "Draw original isometric technical cutaways of real mechanisms for articles, documentation and product explainers. Use precise fine lines, opaque shaded parts and a single working control tied to a physical quantity.",
+      "whenToUse": "",
+      "path": "illustration-isometric-v2/SKILL.md",
+      "id": "illustration-isometric-v2",
+      "displayName": "illustration-isometric-v2"
+    },
+    {
+      "name": "illustration-line-interior",
+      "description": "Draws original hand-written SVG spot scenes in the Line interior style, wide airy rooms or terraces where slim, realistic people do design and coding work. A thin uniform indigo outline (1.4 px at 480 wide) runs around mostly white fills. Sparse flat accents (teal, sage, coral, mustard, lavender, peach wood) cover under 7% of the card. Pale lavender 1 px background decor (brick clusters, pendant l",
+      "whenToUse": "",
+      "path": "illustration-line-interior/SKILL.md",
+      "id": "illustration-line-interior",
+      "displayName": "illustration-line-interior"
+    },
+    {
+      "name": "illustration-one-line",
+      "description": "Draws original hand-written SVG spot illustrations in the One-line style, joyful action figures doing design and coding work. One continuous uniform black line (2.3 px at 480 wide) loops and doubles back to draw the whole figure. Flat coral, periwinkle and white patches sit behind the line, wobbly and deliberately knocked 2–6 px out of register like a misprinted riso. Tops carry coral stripe lines",
+      "whenToUse": "",
+      "path": "illustration-one-line/SKILL.md",
+      "id": "illustration-one-line",
+      "displayName": "illustration-one-line"
+    },
+    {
+      "name": "illustration-outlined-cartoon",
+      "description": "Draws original hand-authored SVG spot illustrations in an outlined cartoon style for design and coding subjects. Identifying traits: a warm near-black ink outline on every flat fill in three weights (2.5 / 2 / 1.5 px), tapered ink slivers for folds, brows and finger splits, big-headed characters with huge white eyes, thick brows, open smiles and pink blush, blob hair with white highlight dashes, a",
+      "whenToUse": "",
+      "path": "illustration-outlined-cartoon/SKILL.md",
+      "id": "illustration-outlined-cartoon",
+      "displayName": "illustration-outlined-cartoon"
+    },
+    {
+      "name": "illustration-teal-spot",
+      "description": "Draws original spot illustrations of one hero object as SVG cards (480x360) in a teal-on-white style. Identifying traits are a single object in a fixed oblique 3/4 view showing top, front and right faces; white main faces with teal only on side faces and accents; thin dark-teal outlines on every edge; a hard, unblurred deep-teal drop shadow pushed down-right; and two to four small floating extras ",
+      "whenToUse": "",
+      "path": "illustration-teal-spot/SKILL.md",
+      "id": "illustration-teal-spot",
+      "displayName": "illustration-teal-spot"
+    },
+    {
+      "name": "illustration-two-colour-brush",
+      "description": "Draws original design and coding scenes as hand-authored SVG cards (480x360) in a two-colour brush-marker style. Identifying traits: thick wobbly black marker lines with blobby ends, built as filled ribbons; one second ink, mint green, in flat blocks that slip 2-10 px off the line like a misregistered print; solid black hair, trousers and shoes with mint highlight dashes; and a crinkly squiggle ca",
+      "whenToUse": "",
+      "path": "illustration-two-colour-brush/SKILL.md",
+      "id": "illustration-two-colour-brush",
+      "displayName": "illustration-two-colour-brush"
+    },
+    {
+      "name": "illustration-vintage-emblem",
+      "description": "Draws original hand-authored SVG badge illustrations in a vintage emblem style for design and coding subjects. Identifying traits: a seven-colour screen-print palette (green-black ink, cream, terracotta, sand, tan, pale, a touch of teal) with no gradients; one chunky hero object in thick 3.6 px ink outlines, shaded with woodcut gouges and lit with pale streaks; a terracotta sun disc behind it, cut",
+      "whenToUse": "",
+      "path": "illustration-vintage-emblem/SKILL.md",
+      "id": "illustration-vintage-emblem",
+      "displayName": "illustration-vintage-emblem"
+    }
+  ]
+}

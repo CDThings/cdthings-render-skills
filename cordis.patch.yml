@@ -1,0 +1,4 @@
+- insert:
+    - id: cdthings-render-skills
+      name: '@local/cdthings-render-skills'
+      config: {}
