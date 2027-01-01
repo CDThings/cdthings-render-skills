@@ -1,11 +1,7 @@
-﻿
-# 凭据与原始素材（绝不入库）
+# 凭据（含 PAT，绝不入库）
 .git-credentials
 *.git-credentials
 .env
-promo/source/
-promo/gen_hero.py
-promo/gen_bg.py
-promo/compose_v3.py
-promo/compose_v4.py
 
+# 推广物料（卡片/脚本/原始素材）—— 非仓库业务文件，整体排除
+promo/
