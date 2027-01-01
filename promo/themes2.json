@@ -1,0 +1,16 @@
+[
+  {
+    "id": "04",
+    "file": "04.png",
+    "label": "封面炫光",
+    "ratio": "9:16",
+    "prompt": "An ultra-bold, high-impact 3D promotional hero render for an open-source AI rendering skills mega-collection, vertical 9:16. Edge-to-edge, no border, no frame, no watermark, no readable text, no letters, no numbers, no social icons, no logo. Scene: a deep near-black void with a fine RGB pixel dot matrix and strong CRT scanlines. In the center, a massive dramatic composition: four 3D objects arranged in a tight diamond cluster orbiting a blinding blue-white supernova core with intense volumetric god rays bursting outward. The four objects: (1) a chunky retro-futuristic 3D camera with a glowing lens, (2) a floating isometric neon city block with electric blue edge lighting, (3) a tilted glossy code-editor card with rainbow syntax lines, (4) a polaroid photo frame with an abstract low-poly landscape. The objects have heavy PBR materials, glossy and matte surfaces, tiny emissive edge lights. A thick rainbow gradient ribbon (red→magenta→violet→blue→cyan) weaves dynamically through the cluster as the visual signature. Style: hyper-energetic, cinematic 3D render, ultra-sharp focus on the cluster, strong bloom and chromatic aberration, film grain, high contrast, electric energy. The composition feels like it is exploding with light, premium and viral-ready. No text, no labels, no people, no UI."
+  },
+  {
+    "id": "05",
+    "file": "05.png",
+    "label": "管线暗场",
+    "ratio": "16:9",
+    "prompt": "A wide cinematic 16:9 banner for an open-source AI rendering skills mega-collection, edge-to-edge, no border, no frame, no watermark, no readable text, no letters, no numbers, no social icons, no logo. Scene: a dark near-black stage with subtle fine RGB pixel dot matrix and gentle scanlines. Four 3D objects arranged in a horizontal row, each on its own small floating platform with a soft spotlight: (left to right) a chunky retro 3D camera, a floating isometric neon city block, a tilted glossy code-editor card, a polaroid photo frame with an abstract landscape. Each object casts a long dramatic shadow and glows with a subtle rim light. Between the objects, thin luminous blue energy threads connect them, suggesting a pipeline. A thick rainbow gradient ribbon (red→magenta→violet→blue) sweeps horizontally across the bottom third as the visual signature. Style: ultra-cinematic 3D render, PBR materials, dramatic volumetric spotlights, strong bloom, film grain, high contrast, premium editorial look. No text, no labels, no people, no UI."
+  }
+]
