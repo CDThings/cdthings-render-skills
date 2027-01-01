@@ -1,0 +1,29 @@
+[
+  {
+    "id": "01",
+    "file": "01.png",
+    "label": "竖版主视觉",
+    "lines": [],
+    "cap": 0,
+    "ratio": "9:16",
+    "prompt": "A bold, premium 3D render promotional poster for an open-source AI rendering skills mega-collection. The composition is vertical 9:16, edge-to-edge, no border, no frame, no watermark, no readable text, no letters, no numbers, no social icons, no logo. Scene: a dark near-black (#0d0d10) void with a subtle fine RGB pixel dot matrix and gentle scanlines. In the exact center, a large glowing 3D object cluster arranged in a dynamic floating composition: (1) a stylized low-poly 3D camera (camera = video pipeline), (2) a floating isometric 3D city block with neon-lit edges (city3d), (3) a flat vector illustration card showing a code editor window (web motion), (4) a small photo frame with an abstract landscape (image pipeline). All four objects orbit a central luminous blue-white core with soft volumetric light rays. The color palette: deep black background, electric blue (#2f88ff) accents, warm orange highlights, and a subtle rainbow gradient ribbon (red→purple→blue) weaving through the composition as a visual signature. Style: ultra-realistic 3D render with PBR materials, soft studio lighting, depth of field, subtle chromatic aberration, film grain, and a cinematic bloom. The objects have clean modern industrial design, matte and glossy surfaces, with tiny emissive edge lights. No text, no labels, no icons, no people."
+  },
+  {
+    "id": "02",
+    "file": "02.png",
+    "label": "方形主视觉",
+    "lines": [],
+    "cap": 0,
+    "ratio": "1:1",
+    "prompt": "A bold, premium 3D render promotional poster for an open-source AI rendering skills mega-collection. The composition is square 1:1, edge-to-edge, no border, no frame, no watermark, no readable text, no letters, no numbers, no social icons, no logo. Scene: a dark near-black (#0d0d10) void with a subtle fine RGB pixel dot matrix and gentle scanlines. In the exact center, a large glowing 3D object cluster arranged in a compact floating composition: (1) a stylized low-poly 3D camera, (2) a floating isometric 3D city block with neon-lit edges, (3) a flat vector illustration card showing a code editor window, (4) a small photo frame with an abstract landscape. All four objects orbit a central luminous blue-white core with soft volumetric light rays. The color palette: deep black background, electric blue (#2f88ff) accents, warm orange highlights, and a subtle rainbow gradient ribbon (red→purple→blue) weaving through the composition as a visual signature. Style: ultra-realistic 3D render with PBR materials, soft studio lighting, depth of field, subtle chromatic aberration, film grain, and a cinematic bloom. The objects have clean modern industrial design, matte and glossy surfaces, with tiny emissive edge lights. No text, no labels, no icons, no people."
+  },
+  {
+    "id": "03",
+    "file": "03.png",
+    "label": "横版主视觉",
+    "lines": [],
+    "cap": 0,
+    "ratio": "16:9",
+    "prompt": "A bold, premium 3D render promotional banner for an open-source AI rendering skills mega-collection. The composition is wide 16:9, edge-to-edge, no border, no frame, no watermark, no readable text, no letters, no numbers, no social icons, no logo. Scene: a dark near-black (#0d0d10) void with a subtle fine RGB pixel dot matrix and gentle scanlines. In the center-right, a large glowing 3D object cluster arranged in a horizontal floating composition: (1) a stylized low-poly 3D camera, (2) a floating isometric 3D city block with neon-lit edges, (3) a flat vector illustration card showing a code editor window, (4) a small photo frame with an abstract landscape. All four objects orbit a central luminous blue-white core with soft volumetric light rays extending leftward. The color palette: deep black background, electric blue (#2f88ff) accents, warm orange highlights, and a subtle rainbow gradient ribbon (red→purple→blue) weaving through the composition as a visual signature. Style: ultra-realistic 3D render with PBR materials, soft studio lighting, depth of field, subtle chromatic aberration, film grain, and a cinematic bloom. The objects have clean modern industrial design, matte and glossy surfaces, with tiny emissive edge lights. No text, no labels, no icons, no people."
+  }
+]
