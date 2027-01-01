@@ -1,5 +1,11 @@
-﻿.git-credentials
+﻿
+# 凭据与原始素材（绝不入库）
+.git-credentials
 *.git-credentials
 .env
-promo/raw/
-promo/raw2/
+promo/source/
+promo/gen_hero.py
+promo/gen_bg.py
+promo/compose_v3.py
+promo/compose_v4.py
+
